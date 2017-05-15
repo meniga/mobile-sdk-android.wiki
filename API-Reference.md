@@ -1,1 +1,1 @@
-The API Reference is generated with Javadoc and can be found <a href="./api" target="_blank">here</a>
+The API Reference is generated with Javadoc and can be found <a href="http://docs.dev.meniga.net/docs/front-ends/mobile-sdk/android/api/" target="_blank">here</a>

@@ -1,7 +1,7 @@
 # Android
-* [API reference](./api.md)
-* [Getting started](./getting-started.md)
-* [Authentication](./authentication.md)
-* [Objects](./objects.md)
+* [API reference](./API-Reference)
+* [Getting started](./Getting-started)
+* [Authentication](./Authentication)
+* [Objects](./Objects)
 * [Persistence / Caching](./Persistence)
-* [Changelog](./changelog.md)
+* [Transactions](./Transactions)
